@@ -1,0 +1,52 @@
+{
+  "name": "@homeconnect/api",
+  "version": "0.0.1",
+  "private": true,
+  "scripts": {
+    "dev": "nest start --watch",
+    "build": "nest build",
+    "start": "node dist/src/main",
+    "lint": "eslint src test --ext .ts",
+    "test": "jest --runInBand",
+    "clean": "node -e \"require('fs').rmSync('dist',{recursive:true,force:true})\"",
+    "prisma:generate": "prisma generate",
+    "prisma:migrate": "prisma migrate deploy",
+    "prisma:migrate:dev": "prisma migrate dev"
+  },
+  "dependencies": {
+    "@homeconnect/shared-types": "workspace:*",
+    "@homeconnect/validation": "workspace:*",
+    "@nestjs/common": "11.1.6",
+    "@nestjs/config": "4.0.2",
+    "@nestjs/core": "11.1.6",
+    "@nestjs/platform-express": "11.1.6",
+    "@nestjs/platform-socket.io": "11.1.6",
+    "@nestjs/swagger": "11.2.0",
+    "@nestjs/websockets": "11.1.6",
+    "@prisma/client": "6.16.1",
+    "firebase-admin": "13.5.0",
+    "multer": "2.0.2",
+    "reflect-metadata": "0.2.2",
+    "rxjs": "7.8.2",
+    "socket.io": "4.8.1",
+    "zod": "3.25.76"
+  },
+  "devDependencies": {
+    "@nestjs/cli": "11.0.10",
+    "@nestjs/schematics": "11.0.7",
+    "@nestjs/testing": "11.1.6",
+    "@types/express": "^5.0.6",
+    "@types/jest": "30.0.0",
+    "@types/multer": "2.0.0",
+    "@types/node": "24.3.0",
+    "@types/supertest": "6.0.3",
+    "@typescript-eslint/eslint-plugin": "8.41.0",
+    "@typescript-eslint/parser": "8.41.0",
+    "eslint": "8.57.1",
+    "jest": "30.1.3",
+    "prisma": "6.16.1",
+    "supertest": "7.1.4",
+    "ts-jest": "29.4.1",
+    "typescript": "5.9.2"
+  }
+}
